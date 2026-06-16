@@ -1,0 +1,8 @@
+{
+  "name": "Niyyah - Islamic Productivity",
+  "description": "Companion cerdas untuk meningkatkan produktivitas serta kualitas ibadah harian Muslim dengan dukungan AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

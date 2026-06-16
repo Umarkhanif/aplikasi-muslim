@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B7A70"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shadow -->
+  <circle cx="54" cy="56" r="50" fill="#00000028"/>
+
+  <!-- Background circle -->
+  <circle cx="54" cy="54" r="50" fill="url(#bg)"/>
+
+  <!-- Outer ring -->
+  <circle cx="54" cy="54" r="46" fill="none" stroke="#FFFFFF20" stroke-width="1.5"/>
+
+  <!-- Inner ring -->
+  <circle cx="54" cy="54" r="35" fill="none" stroke="#FFFFFF10" stroke-width="1"/>
+
+  <!-- Corner dots -->
+  <circle cx="54" cy="12" r="1.8" fill="#FFFFFF30"/>
+  <circle cx="54" cy="96" r="1.8" fill="#FFFFFF30"/>
+  <circle cx="12" cy="54" r="1.8" fill="#FFFFFF30"/>
+  <circle cx="96" cy="54" r="1.8" fill="#FFFFFF30"/>
+
+  <!-- Crescent arc above text -->
+  <path d="M42,36 A18,18 0 0,1 66,36" fill="none" stroke="#FFFFFF40" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Circle below text -->
+  <circle cx="54" cy="74" r="2" fill="#F59E0B" opacity="0.7"/>
+
+  <!-- Inner glow -->
+  <circle cx="54" cy="54" r="30" fill="#FFFFFF" opacity="0.03"/>
+</svg>

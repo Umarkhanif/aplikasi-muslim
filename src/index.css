@@ -1,0 +1,93 @@
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/plus-jakarta-sans/800.css";
+@import "@fontsource/playfair-display/700.css";
+@import "@fontsource/playfair-display/700-italic.css";
+@import "@fontsource/amiri/400.css";
+@import "@fontsource/amiri/700.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-amiri: "Amiri", serif;
+
+  --color-bg-base: #FDFDFC; 
+  --color-bg-surface: #FFFFFF;
+  
+  /* Brand Colors - Sophisticated Shades */
+  --color-accent-teal: #0D9488; 
+  --color-accent-gold: #B45309; 
+  --color-accent-indigo: #4338CA; 
+  
+  --color-text-primary: #0F172A; 
+  --color-text-secondary: #475569;
+  --color-text-muted: #94A3B8;
+  
+  --color-danger: #BE123C;
+  --color-success: #059669;
+
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 2.5rem;
+  --radius-5xl: 3.5rem;
+
+  --shadow-premium: 0 20px 50px -12px rgba(0, 0, 0, 0.05), 0 4px 12px -4px rgba(0, 0, 0, 0.02);
+}
+
+@layer base {
+  body {
+    @apply bg-bg-base text-text-primary font-sans antialiased shrink-0 overflow-x-hidden;
+    background-image: 
+      radial-gradient(circle at 0% 0%, rgba(13, 148, 136, 0.02) 0%, transparent 40%),
+      radial-gradient(circle at 100% 0%, rgba(180, 83, 9, 0.02) 0%, transparent 40%),
+      radial-gradient(circle at 50% 100%, rgba(67, 56, 202, 0.02) 0%, transparent 40%);
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-text-primary;
+  }
+
+  .font-amiri {
+    @apply font-amiri leading-[1.8];
+  }
+
+  .label-caps {
+    @apply text-[9px] md:text-[10px] uppercase font-black tracking-[0.3em] text-text-muted/70;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/80 backdrop-blur-2xl border border-white shadow-premium;
+  }
+
+  .surface-elevated {
+    @apply bg-white border border-black/[0.03] shadow-premium;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.1; }
+  50% { opacity: 0.3; }
+}
